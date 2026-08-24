@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmtheater De Lichtkrant — Kassa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="kassa">
+        <header class="kop">
+            <p class="merk">Filmtheater</p>
+            <h1>De Lichtkrant</h1>
+            <p class="ondertitel">Online kassa — tickets berekenen</p>
+        </header>
+
+        <section class="formulier">
+            <div class="veld">
+                <label for="leeftijd">Leeftijd bezoeker</label>
+                <input type="number" id="leeftijd" name="leeftijd" placeholder="bv. 34">
+            </div>
+
+            <div class="veld">
+                <label for="aantal">Aantal tickets</label>
+                <input type="number" id="aantal" name="aantal" placeholder="bv. 2">
+            </div>
+
+            <button id="bereken" type="button">Bereken prijs</button>
+
+            <p class="foutmelding" id="fout"></p>
+        </section>
+
+        <section class="resultaat" id="resultaat" aria-live="polite">
+            <p class="resultaat-label">Totaalprijs</p>
+            <p class="resultaat-bedrag" id="bedrag">—</p>
+        </section>
+
+        <footer class="info">
+            <h2>Tarieven</h2>
+            <ul>
+                <li>Kind (jonger dan 12 jaar): &euro;6,00 per ticket</li>
+                <li>Volwassene (12 jaar en ouder): &euro;11,00 per ticket</li>
+                <li>Groepskorting: 10% korting bij 5 of meer tickets</li>
+            </ul>
+        </footer>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

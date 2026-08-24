@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bestelformulier</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="brand">
+            <h2>Merch &amp; Co</h2>
+            <p>Bestelformulier</p>
+        </div>
+        <form id="orderForm">
+            <div class="field">
+                <label class="field-label">Product</label>
+                <label class="product-option"><span class="left"><input type="radio" name="product" value="20" required> T-shirt</span><span class="price">€20,00</span></label>
+                <label class="product-option"><span class="left"><input type="radio" name="product" value="35"> Hoody</span><span class="price">€35,00</span></label>
+                <label class="product-option"><span class="left"><input type="radio" name="product" value="30"> Tas</span><span class="price">€30,00</span></label>
+            </div>
+
+            <div class="field">
+                <label class="field-label" for="quantity">Aantal</label>
+                <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+            </div>
+
+            <div class="field">
+                <label class="field-label" for="shipping">Verzendoptie</label>
+                <select id="shipping" name="shipping" required>
+                    <option value="0">Standaard levering — gratis</option>
+                    <option value="7">Spoedlevering — €7,00</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label class="field-label" for="promoCode">Promotiecode <span style="font-weight:400; color:#9ca3af;">(optioneel)</span></label>
+                <input type="text" id="promoCode" name="promoCode" placeholder="Voer code in">
+            </div>
+
+            <button type="button" onclick="calculateTotal()">Bereken totaal</button>
+
+            <div class="result" id="resultBox">
+                <span class="label">Totaal</span>
+                <span class="amount" id="result"></span>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,176 @@
+:root {
+    --bg: #1a1814;
+    --kaart: #25221d;
+    --rand: #3a352d;
+    --tekst: #e8e3d8;
+    --tekst-zwak: #9e978a;
+    --accent: #d4a347;
+    --accent-donker: #b8892f;
+    --fout: #d97757;
+    --succes: #8bb87a;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--bg);
+    color: var(--tekst);
+    font-family: 'Work Sans', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    line-height: 1.5;
+}
+
+.kassa {
+    background: var(--kaart);
+    border: 1px solid var(--rand);
+    border-radius: 4px;
+    padding: 2.5rem;
+    max-width: 480px;
+    width: 100%;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.kop {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--rand);
+}
+
+.merk {
+    color: var(--tekst-zwak);
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 0.25rem;
+}
+
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    font-size: 2.4rem;
+    color: var(--accent);
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+}
+
+.ondertitel {
+    color: var(--tekst-zwak);
+    font-size: 0.9rem;
+}
+
+.formulier {
+    margin-bottom: 1.5rem;
+}
+
+.veld {
+    margin-bottom: 1.25rem;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--tekst);
+    margin-bottom: 0.4rem;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 0.7rem 0.9rem;
+    background: var(--bg);
+    border: 1px solid var(--rand);
+    color: var(--tekst);
+    font-family: inherit;
+    font-size: 1rem;
+    border-radius: 3px;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+button {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    background: var(--accent);
+    color: var(--bg);
+    border: none;
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 0.02em;
+    transition: background 0.15s;
+}
+
+button:hover {
+    background: var(--accent-donker);
+}
+
+.foutmelding {
+    color: var(--fout);
+    font-size: 0.9rem;
+    margin-top: 0.75rem;
+    min-height: 1.2em;
+}
+
+.resultaat {
+    background: var(--bg);
+    border: 1px solid var(--rand);
+    border-radius: 3px;
+    padding: 1.25rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.resultaat-label {
+    color: var(--tekst-zwak);
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+}
+
+.resultaat-bedrag {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.info {
+    border-top: 1px solid var(--rand);
+    padding-top: 1.25rem;
+}
+
+.info h2 {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--tekst-zwak);
+    margin-bottom: 0.75rem;
+}
+
+.info ul {
+    list-style: none;
+    font-size: 0.9rem;
+    color: var(--tekst);
+}
+
+.info li {
+    padding: 0.25rem 0;
+    color: var(--tekst-zwak);
+}

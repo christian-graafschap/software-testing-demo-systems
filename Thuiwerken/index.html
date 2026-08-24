@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thuiswerkaanvraag — Medewerkersportaal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="topbar-brand">Hartman &amp; Partners — Medewerkersportaal</div>
+    <div class="topbar-user">Ingelogd als: HR-afdeling</div>
+  </div>
+
+  <!-- Sub-header breadcrumb -->
+  <div class="subheader">
+    <div class="breadcrumb">
+      Portaal <span>›</span> HR-diensten <span>›</span> <strong>Thuiswerkaanvraag beoordelen</strong>
+    </div>
+  </div>
+
+  <!-- Page content -->
+  <div class="page">
+
+    <h1 class="page-title">Thuiswerkaanvraag beoordelen</h1>
+    <p class="page-subtitle">Vul de gegevens van de werknemer in om te controleren of thuiswerken is toegestaan.</p>
+
+    <div class="info-box">
+      <strong>Thuiswerken is toegestaan</strong> als de werknemer ouder is dan 50 jaar én meer dan
+      5 jaar in dienst is, of als de werknemer een doktersverklaring heeft.
+    </div>
+
+    <div class="card">
+      <div class="card-title">Gegevens werknemer</div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="leeftijd">Leeftijd <span class="label-hint">(jaren)</span></label>
+          <input type="number" id="leeftijd" min="16" max="99" placeholder="bijv. 47">
+        </div>
+        <div class="form-group">
+          <label for="dienstjaren">Jaren in dienst</label>
+          <input type="number" id="dienstjaren" min="0" max="50" placeholder="bijv. 3">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Doktersverklaring</label>
+        <label class="checkbox-group" for="dokter">
+          <input type="checkbox" id="dokter">
+          <div class="checkbox-label">
+            <strong>Werknemer heeft een geldige doktersverklaring</strong>
+            <span>Aangeleverd bij HR en geregistreerd in het personeelsdossier</span>
+          </div>
+        </label>
+      </div>
+
+      <hr class="divider">
+
+      <button class="btn-primary" onclick="beoordeel()">Aanvraag beoordelen</button>
+
+      <!-- Result -->
+      <div class="result" id="result">
+        <div class="result-icon" id="result-icon"></div>
+        <div class="result-body">
+          <div class="result-title" id="result-title"></div>
+          <div class="result-detail" id="result-detail"></div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="footer">Hartman &amp; Partners B.V. &mdash; HR-systeem v2.4.1 &mdash; Alleen voor intern gebruik</div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
